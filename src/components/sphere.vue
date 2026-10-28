@@ -1,5 +1,8 @@
 <template>
-  <div ref="canvasContainer" class="w-full h-screen overflow-hidden fixed"></div>
+  <div
+    ref="canvasContainer"
+    class="fixed top-0 left-0 w-full h-screen overflow-hidden"
+  ></div>
 </template>
 
 <script>
@@ -28,20 +31,25 @@ export default {
 
       const updateSphereSizes = () => {
         let baseSize = Math.min(p.windowWidth, p.windowHeight);
-        sphereSize1 = baseSize * 0.2; // Increased size of smaller sphere
-        sphereSize2 = baseSize * 0.35; // Increased size of larger sphere
+        sphereSize1 = baseSize * 0.35;
+        sphereSize2 = baseSize * 0.6;
+      };
+
+      // Orthographic camera: on-screen size equals the real radius,
+      // so nothing gets stretched toward the edges by perspective
+      const applyCamera = () => {
+        p.ortho(-p.width / 2, p.width / 2, -p.height / 2, p.height / 2, -5000, 5000);
       };
 
       p.setup = () => {
         canvas = p.createCanvas(p.windowWidth, p.windowHeight, p.WEBGL);
+        applyCamera();
         updateSphereSizes();
       };
 
       p.draw = () => {
         p.background(255);
         p.noFill();
-        p.stroke(0);
-        p.strokeWeight(1.5);
 
         // Update rotation angles
         angleX1 += sensitivity * (p.pmouseY - p.mouseY);
@@ -52,19 +60,24 @@ export default {
         angleY2 += sensitivity * (p.pmouseX - p.mouseX);
         angleZ2 += sensitivity * (p.pmouseX - p.mouseX);
 
-        let moveUpAmount = -p.height * 0.03; // Moves spheres slightly up
+        let moveUpAmount = -p.height * 0.01; // Moves spheres slightly up
 
+        // Inner sphere: black, thin
+        p.stroke(0);
+        p.strokeWeight(1);
         p.push();
-        p.translate(0, moveUpAmount); // Move first sphere up
+        p.translate(0, moveUpAmount);
         p.rotateX(angleX1);
         p.rotateY(angleY1);
         p.rotateZ(angleZ1);
         p.sphere(sphereSize1);
         p.pop();
 
+        // Outer sphere: red, thicker
         p.stroke("#DC4E36");
+        p.strokeWeight(1.5);
         p.push();
-        p.translate(0, moveUpAmount); // Move second sphere up
+        p.translate(0, moveUpAmount);
         p.rotateX(angleX2);
         p.rotateY(angleY2);
         p.rotateZ(angleZ2);
@@ -75,6 +88,7 @@ export default {
       this.handleResize = () => {
         if (canvas) {
           p.resizeCanvas(p.windowWidth, p.windowHeight);
+          applyCamera(); // resizing resets the camera, so reapply ortho
           updateSphereSizes();
         }
       };

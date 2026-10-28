@@ -23,13 +23,13 @@ export default {
 </script>
 
 <template>
-  <div class="grid grid-cols-1 sm:grid-cols-2 mt-20 ml-6 gap-5">
+  <div class="grid grid-cols-1 sm:grid-cols-2 mt-20 ml-6 gap-5 font-light ">
 
-    <p v-if="project.titleText" class="poppins text-5xl w-ful pr-6 sm:text-7xl text-[#DC4E36] font-bold italic">
+    <p v-if="project.titleText" class="poppins text-5xl w-ful pr-6 sm:text-7xl text-[#DC4E36] font-medium italic">
       {{ project.titleText }}
     </p>
 
-    <p v-if="project.descriptionText" class="poppins text-xl w-full pr-6 sm:text-2xl mt-5 sm:mt-10 w-full col-start-1">
+    <p v-if="project.descriptionText" class="poppins font-light text-xl w-full pr-6 sm:text-2xl mt-5 sm:mt-10 w-full col-start-1">
       {{ project.descriptionText }}
     </p>
 
@@ -37,7 +37,7 @@ export default {
     <img v-if="project.titleImage" class="mt-5 w-full pr-6 sm:w-auto col-start-1" :src="project.titleImage" alt="">
     <video v-else-if="project.video" :src="project.video" class="mt-5  col-start-1 w-full pr-6 object-cover" autoplay muted loop playsinline @click="unmuteAndPlay"></video>
 
-    <p v-if="project.description05Text" class="poppins text-lg pr-3 w-full sm:w-1/3 mt-5 w-4/5">
+    <p v-if="project.description05Text" class="poppins font-light text-lg pr-3 w-full sm:w-1/3 mt-5 w-4/5">
       {{ project.description05Text }}
     </p>
 

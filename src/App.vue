@@ -1,12 +1,12 @@
 <template>
   <div class="flex flex-col min-h-screen">
     <header class="m-4">
-      <nav class="text-[#DC4E36]">
+      <nav class="text-[#000000]">
         <RouterLink
-          class="poppins font-medium italic text-2xl fixed z-10 ml-2 hover:rotate-180 transition-none"
+          class="poppins font-extralight text-2xl fixed z-10 ml-2 hover:rotate-180 transition-none hover:font-light"
           to="/"
         >
-          thearavnsbækbode
+          thea ravnsbæk bode
         </RouterLink>
       </nav>
     </header>
@@ -16,14 +16,14 @@
     </main>
 
     <footer class="fixed bottom-1 right-4 w-full flex justify-end">
-      <nav class="text-[#DC4E36] flex gap-6 m-4">
-        <RouterLink class="font-medium italic text-2xl hover:rotate-6" to="/mystuff">
+      <nav class="text-[#000000] flex gap-6 m-4">
+        <RouterLink class="font-extralight italic text-2xl hover:rotate-6 hover:font-light" to="/mystuff">
           work
         </RouterLink>
-        <RouterLink class="font-medium italic text-2xl hover:-rotate-6" to="/about">
+        <RouterLink class="font-extralight italic text-2xl hover:-rotate-6 hover:font-light" to="/about">
           about
         </RouterLink>
-        <RouterLink class="font-medium italic text-2xl hover:rotate-6" to="/contact">
+        <RouterLink class="font-extralight italic text-2xl hover:rotate-6 hover:font-light" to="/contact">
           contact
         </RouterLink>
       </nav>
