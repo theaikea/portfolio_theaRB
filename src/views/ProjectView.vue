@@ -23,7 +23,7 @@ export default {
 </script>
 
 <template>
-  <div class="grid grid-cols-1 sm:grid-cols-2 mt-20 ml-6 gap-5 font-light ">
+  <div class="grid grid-cols-1 sm:grid-cols-2 mt-20 ml-6 gap-5 font-light  ">
 
     <p v-if="project.titleText" class="poppins text-5xl w-ful pr-6 sm:text-7xl text-[#DC4E36] font-medium italic">
       {{ project.titleText }}

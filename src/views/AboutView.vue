@@ -1,7 +1,7 @@
 <template>
   <div>
     <div class="grid grid-cols-1 md:grid-cols-2  md:ml-6 poppins">
-      <p class="font-extralight col-start-1 row-start-5">Hej! I’m Thea Ravnsbæk Bode </p>
+      <p class="font-extralight col-start-1 row-start-5">Hej! I’m Thea Ravnsbæk Bode. I am a creative digital designer </p>
        <p class="col-start-1 row-start-6 mt-3"> Education</p>
        <p class="text-base font-extralight col-start-1 row-start-7"> Danish School of Media and Journalism,</p>
        <p class=" text-base font-extralight col-start-1 row-start-8"> Bachelor’s degree in Visual Communication, Coded Design</p>

@@ -1,18 +1,15 @@
+<script>
+import sphere from '@/components/sphere.vue';
 
-  <script>
-  import sphere from '@/components/sphere.vue';
-  
-  export default {
-    components: {
-      sphere
-    }
-  };
-  </script>
-  
+export default {
+  components: {
+    sphere
+  }
+};
+</script>
 
-  <template>
-
-<sphere></sphere>
-
-
-  </template>
+<template>
+  <div class="bg-gray-200 min-h-screen">
+    <sphere></sphere>
+  </div>
+</template>

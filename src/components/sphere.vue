@@ -1,7 +1,7 @@
 <template>
   <div
     ref="canvasContainer"
-    class="fixed top-0 left-0 w-full h-screen overflow-hidden"
+    class="fixed top-0 left-0 w-full h-screen overflow-hidden "
   ></div>
 </template>
 
@@ -48,7 +48,7 @@ export default {
       };
 
       p.draw = () => {
-        p.background(255);
+        p.background("#F3F4F6");
         p.noFill();
 
         // Update rotation angles
