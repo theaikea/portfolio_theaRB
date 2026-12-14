@@ -120,6 +120,15 @@ body {
     font-style: italic;
 }
 
+.glimt{
+    background-image: url('images/glimt-gallery.jpg');
+    background-size: contain;
+    width: 50vw;
+    height: 55vh;
+    position: sticky;
+    background-attachment: fixed;
+}
+
 .rabalder{
     background-image: url('images/musikinstrumenterbutik_rabalder.png');
     background-size: contain;

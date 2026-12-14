@@ -1,5 +1,22 @@
 [
     {
+        "id": "glimt",
+        "titleText": "Bachelor assignment: GLIMT*KBH",
+        "descriptionText": "GLIMT*KBH is my bachelor project from the Coded Design programme at the Danish School of Media and Journalism, made together with Charlotte Berg Borup. It is a digital archive of glimpses of Copenhagen: architectural details, textures and small everyday fragments you usually walk past. We designed and built a website, a mobile app, a postcard generator and a walking-route generator, so people can explore the city through images, contribute their own photos, and take the archive with them out into the streets.",
+        "video": "/media/glimt-website.mp4",
+        "description05Text": "A walkthrough of the website (click the video to enable sound).",
+        "Image2": "/media/glimt-website-mockup.jpg",
+        "description2Text": "The website is built as a visual archive. Images sit in a collage you can wander through, filter and open. Click a photo and you get the little facts around it: neighbourhood, time, colour.",
+        "Image3": "/media/glimt-image-detail.jpg",
+        "description25Text": "We also made a mobile app so you can browse, upload and move through the archive on your phone while you are actually in the city.",
+        "image4": "/media/glimt-app-mockup.jpg",
+        "description3Text": "The route generator lets you plot a walk from the photos in the archive, or follow a curated route through a neighbourhood.",
+        "image5": "/media/glimt-route.jpg",
+        "description4Text": "The process documentation gathers our research, tests and design decisions from the bachelor project.",
+        "descriptionText2": "Try the products: <a href='https://kbh-samlet2.web.app/' target='_blank' class='text-[#DC4E36] underline'>Website</a> · <a href='https://kbh-glimt-mobile.web.app/' target='_blank' class='text-[#DC4E36] underline'>App</a> · <a href='https://glimtkbh-postkortgenerator.web.app' target='_blank' class='text-[#DC4E36] underline'>Postcard generator</a> · <a href='https://glimtkbh-rutegenerator.web.app' target='_blank' class='text-[#DC4E36] underline'>Route generator</a><br><br>Read the process documentation: <a href='/media/glimt-dokumentation.pdf' target='_blank' class='text-[#DC4E36] underline'>Dokumentation af forarbejde (PDF)</a>",
+        "image7": "/media/white.png"
+    },
+    {
         "id": "rabalder",
         "titleText": "Designing a visual identity for a guitarstore",
         "descriptionText": "Rabalder is a fictional guitar store I created, inspired by the aesthetic of 60s–80s rock music, but with a playful, modern twist. It’s named after the Danish band Gasolin’s iconic track Rabalderstræde. For the project, I designed a full visual identity, animated a logo, and built an interactive poster generator.",
