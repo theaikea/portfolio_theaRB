@@ -1,17 +1,31 @@
 <template>
   <div>
-    <div class="grid grid-cols-1 md:grid-cols-2  md:ml-6 poppins">
-      <p class="font-extralight col-start-1 row-start-5">Hej! I’m Thea Ravnsbæk Bode. I am a creative digital designer </p>
-       <p class="col-start-1 row-start-6 mt-3"> Education</p>
-       <p class="text-base font-extralight col-start-1 row-start-7"> Danish School of Media and Journalism,</p>
-       <p class=" text-base font-extralight col-start-1 row-start-8"> Bachelor’s degree in Visual Communication, Coded Design</p>
-    </div>
-    <div class="image-container">
-      <img v-for="(image, index) in images" :key="index" :src="image.src" :style="{ bottom: image.positionY + 'px', left: image.positionX + 'px' }" class="sticker absolute">
+    <div class="md:ml-6 mt-24 md:mt-24 poppins max-w-3xl">
+      <p class="font-extralight">Hej! My name is Thea Ravnsbæk Bode, and I’m a huge nerd and creative graphic and digital designer. I love studying humans’ weird behaviors, wearing long black dresses and listening to vinyl while I eat Djungelvrål.</p>
+
+      <!-- Education -->
+      <h2 class="mt-16 mb-3 font-normal uppercase">Education</h2>
+      <div v-for="(item, index) in education" :key="'edu-' + index" class="grid grid-cols-1 md:grid-cols-[11rem_1fr] gap-x-6 mb-5">
+        <p class="text-base font-extralight italic">{{ item.period }}</p>
+        <div>
+          <p class="text-base font-normal">{{ item.title }}</p>
+          <p v-if="item.description" class="text-base font-extralight mt-1">{{ item.description }}</p>
+        </div>
+      </div>
+
+      <!-- Work experience -->
+      <h2 class="mt-8 mb-3 font-normal uppercase tracking-wide">Work experience</h2>
+      <div v-for="(item, index) in experience" :key="'exp-' + index" class="grid grid-cols-1 md:grid-cols-[11rem_1fr] gap-x-6 mb-5">
+        <p class="text-base font-extralight italic">{{ item.period }}</p>
+        <div>
+          <p class="text-base font-normal">{{ item.title }}</p>
+          <p v-if="item.description" class="text-base font-extralight mt-1">{{ item.description }}</p>
+        </div>
+      </div>
     </div>
 
-    <div class="cvButton ml-8 mt-2 col-start-1 row-start-6 inline-block hover:rotate-180">
-      <a :href="CVTheaPDF" target="_blank" class="poppins font-bold text-[#DC4E36] ">click here to see my resume</a>
+    <div class="image-container">
+      <img v-for="(image, index) in images" :key="index" :src="image.src" :style="{ bottom: image.positionY + 'px', left: image.positionX + 'px' }" class="sticker absolute">
     </div>
   </div>
 </template>
@@ -24,8 +38,6 @@ import Thea5Image from '@/assets/images/thea5.png';
 import Thea6Image from '@/assets/images/thea6.png';
 import Thea8Image from '@/assets/images/thea8.png';
 import Thea9Image from '@/assets/images/thea9.png';
-// Import the PDF file
-import CVTheaPDF from '@/assets/thea_cv.pdf';
 
 export default {
   data() {
@@ -39,8 +51,61 @@ export default {
         { src: Thea8Image, positionX: 600, positionY: -1060, speed: 3 },
         { src: Thea9Image, positionX: 300, positionY: -1600, speed: 7 },
       ],
-      // Assign the imported PDF file to a variable
-      CVTheaPDF: CVTheaPDF
+      education: [
+        {
+          period: 'Aug 2026 – Jun 2028',
+          title: 'University of Copenhagen, MA in Visual Culture',
+          description: 'Through my master’s, I study images and visual media and learn to understand their meaning, use and impact in our society.',
+        },
+        {
+          period: 'Sep 2023 – Jun 2026',
+          title: 'Danish School of Media and Journalism, Bachelor’s degree in Visual Communication, Coded Design',
+          description: 'My bachelor’s has given me strong practical skills in working creatively, conceptually and analytically with graphic and digital design, with a particular focus on code as a creative tool.',
+        },
+        {
+          period: 'Sep 2021 – May 2022',
+          title: 'Fana Folkehøgskule in Bergen, visual arts',
+          description: 'Classes in the principles and techniques of visual art, such as oil painting, charcoal, linocut and watercolour.',
+        },
+        {
+          period: 'Aug 2017 – Jun 2020',
+          title: 'Nørre Gymnasium, upper secondary school, biotechnology and mathematics',
+        },
+      ],
+
+      experience: [
+        {
+          period: 'Aug 2026 –',
+          title: 'Editorial Assistant, Radionauterne',
+          description: 'I develop graphic material such as logos, material for shows and social media videos. I publish podcast episodes via RSS and maintain and further develop their WordPress website. I also write texts, including scripts for Mininaut and episode descriptions.',
+        },
+        {
+          period: 'Oct 2025 – Mar 2026',
+          title: 'Intern, No Parking',
+          description: 'I helped generate ideas and develop concepts for museum exhibitions across the Nordic countries. I made sketches and drafts for tenders and developed graphic material for screens, posters and spaces.',
+        },
+        {
+          period: 'May 2025 –',
+          title: 'Front of house staff/bartender at the culture and comedy venue Teater Play',
+        },
+        {
+          period: 'Feb 2023 – Apr 2025',
+          title: 'Bartender and cloakroom, K. B. Hallen',
+        },
+        {
+          period: 'Jul 2022 – Aug 2023',
+          title: 'Student Assistant, VF-Auktion',
+          description: 'Scanned and numbered stamps and similar items so they could be sold at online auctions.',
+        },
+        {
+          period: 'Aug 2020 – Jun 2021',
+          title: 'Social-pedagogical support assistant for a young man with cerebral palsy taking single-subject HF courses',
+        },
+        {
+          period: 'Sep 2019 – Aug 2021',
+          title: 'Volunteer at KOMsammen KBH, Ventilen’s drop-in centre for young people who feel lonely',
+        },
+      ],
     };
   },
   mounted() {
@@ -74,5 +139,4 @@ export default {
 .sticker {
   height: 60%;
 }
-
 </style>
