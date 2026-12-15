@@ -31,8 +31,8 @@ export default {
 
       const updateSphereSizes = () => {
         let baseSize = Math.min(p.windowWidth, p.windowHeight);
-        sphereSize1 = baseSize * 0.35;
-        sphereSize2 = baseSize * 0.6;
+        sphereSize1 = baseSize * 0.2;
+        sphereSize2 = baseSize * 0.4;
       };
 
       // Orthographic camera: on-screen size equals the real radius,
@@ -75,7 +75,7 @@ export default {
 
         // Outer sphere: red, thicker
         p.stroke("#DC4E36");
-        p.strokeWeight(1.5);
+        p.strokeWeight(1);
         p.push();
         p.translate(0, moveUpAmount);
         p.rotateX(angleX2);

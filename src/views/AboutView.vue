@@ -1,11 +1,11 @@
 <template>
   <div>
-    <div class="md:ml-6 mt-24 md:mt-24 poppins max-w-3xl">
+    <div class="md:ml-6 mt-24 md:mt-24 poppins max-w-2xl">
       <p class="font-extralight text-xl">Hej! My name is Thea Ravnsbæk Bode, and I’m a huge nerd (and a graphic and digital designer). I love studying humans’ weird behaviors, wearing long black dresses and listening to vinyl while I eat Djungelvrål.</p>
 
       <!-- Education -->
       <h2 class="mt-16 mb-6 font-normal uppercase text-xl">Education</h2>
-      <div v-for="(item, index) in education" :key="'edu-' + index" class="grid grid-cols-1 md:grid-cols-[16rem_1fr] gap-x-6 mb-10">
+      <div v-for="(item, index) in education" :key="'edu-' + index" class="grid grid-cols-1 md:grid-cols-[16rem_1fr] gap-x-2 mb-10">
         <p class="text-base font-extralight italic">{{ item.period }}</p>
         <div>
           <p class="text-base font-normal text-lg">{{ item.title }}</p>
@@ -15,10 +15,10 @@
 
       <!-- Work experience -->
       <h2 class="mt-8 mb-6 font-normal uppercase tracking-wide text-xl">Work experience</h2>
-      <div v-for="(item, index) in experience" :key="'exp-' + index" class="grid grid-cols-1 md:grid-cols-[16rem_1fr] gap-x-6 mb-10">
+      <div v-for="(item, index) in experience" :key="'exp-' + index" class="grid grid-cols-1 md:grid-cols-[16rem_1fr] gap-x-2 mb-10">
         <p class="text-base font-extralight italic">{{ item.period }}</p>
         <div>
-          <p class="text-base font-normal text-lg">{{ item.title }}</p>
+          <p class="text-base font-normal">{{ item.title }}</p>
           <p v-if="item.description" class="text-base font-extralight mt-1">{{ item.description }}</p>
         </div>
       </div>
